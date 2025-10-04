@@ -4,8 +4,6 @@ This is a RateLimit that works with ActionFilters and EndPointFilters! An approa
 
 Rate Limit uses **In-Memory** cache by default, but if you set up a **Redis** connection it will use Redis, it is recommended to use Redis for checking the rate limit in the distributed applications. By default, it limits the IP address but you can set ClientId in request headers and the header name is configurable.
 
-## Thank you for giving a ⭐ to this repo!
-
 ---
 
 ## How to add in DI
